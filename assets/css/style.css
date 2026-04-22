@@ -1,0 +1,141 @@
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    color: #1f2937;
+    padding-top: 96px;
+    min-height: 100vh;
+}
+.responsive-svg-container {
+    margin-right: auto;
+    margin-left: auto;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: sans-serif;
+}
+
+
+
+
+/* HEADER */
+header {
+    background-color: #1f2937;
+    border-bottom: 1px solid #d1d5db;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    max-height: 48px;
+    width: auto;
+}
+
+nav {
+    width: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+
+.nav-links li {
+    display: flex;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.nav-links a.active,
+.nav-links a[aria-current="page"] {
+    background-color: #1d4ed8;
+    color: #ffffff;
+}
+
+
+
+/* MAIN */
+.site-main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px;
+    display: grid;
+    gap: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.card h1,
+.card h2 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.card ul {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.chart-placeholder {
+    min-height: 320px;
+    border: 2px dashed #9ca3af;
+    border-radius: 8px;
+    background-color: #f9fafb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #4b5563;
+    font-weight: 600;
+}
+
+
+
+/* FOOTER */
+footer {
+    margin-top: 8px;
+    background-color: #1f2937;
+    color: #ffffff;
+    text-align: center;
+    padding: 14px;
+}
